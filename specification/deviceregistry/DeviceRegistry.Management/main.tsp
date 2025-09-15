@@ -54,7 +54,7 @@ enum Versions {
 
   @doc("Microsoft.DeviceRegistry Resource Provider management API version 2025-10-01.")
   @useDependency(Azure.ResourceManager.Versions.v1_0_Preview_1)
-  @armCommonTypesVersion(Azure.ResourceManager.CommonTypes.Versions.v5)
+  @armCommonTypesVersion(Azure.ResourceManager.CommonTypes.Versions.v6)
   v2025_10_01: "2025-10-01",
 }
 
@@ -73,7 +73,7 @@ interface OperationStatus {
     @doc("The provider namespace (this parameter will not show up in operations).")
     provider: "Microsoft.DeviceRegistry",
 
-    ...LocationParameter,
+    ...LocationResourceParameter,
     ...Foundations.OperationIdParameter,
   ): ArmResponse<OperationStatusResult> | ErrorResponse;
 }
